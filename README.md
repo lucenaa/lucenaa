@@ -40,7 +40,11 @@ Most of my code is written by agents working inside a harness I built and keep e
 ### Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=claude,openai,gemini,langchain,mcp" alt="AI stack" /><br/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" /><br/><br/>
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vite,tailwind,vitest,py,django,postgres,gcp,kubernetes,docker&perline=12" alt="Build stack" />
 </p>
 
